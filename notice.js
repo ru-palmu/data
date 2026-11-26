@@ -57,8 +57,9 @@ window.PALMU_NOTICES = [
 	 start: '2025-12-01',
 	 end: '2035-12-31',
 	 url: 'bys.html'},
-
-
+	{date: '2026-12-05T15:00', text: 'PalHub CHAMPIONSHIP 直前 ver 14:00-',
+	 kind: NOTICE_CATEGORIES.PALHUB,
+	 url: 'https://x.com/palmu_jp/status/2125869708193010000'},
 	{date: '2026-11-10T16:30', text: 'メンテ 14:00-16:30',
 	 kind: NOTICE_CATEGORIES.MAINTENANCE,
 	 links: [
