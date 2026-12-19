@@ -63,7 +63,10 @@ window.PALMU_NOTICES = [
 	{date: '2026-12-24', text: 'セール 12/08 15:00-12/24 21:00 [Champ. 2026]',
 	 kind: NOTICE_CATEGORIES.SALE,
 	 start: '2026-12-08',
-	 links: [{label: "Hop", file: "sales/sale20261208.png"}],
+	 links: [
+		 {label:  "Hop", file: "sales/sale20261208.png"},
+		 {label: "Step", file: "sales/sale20261215.png"}
+	 ],
 	 url: 'https://x.com/palmu_jp/status/2130180577575797022'},
 	{date: '2026-12-01T16:00', text: 'メンテ 14:00-16:00',
 	 kind: NOTICE_CATEGORIES.MAINTENANCE,
