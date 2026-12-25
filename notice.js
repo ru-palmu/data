@@ -68,7 +68,8 @@ window.PALMU_NOTICES = [
 	 start: '2026-12-08',
 	 links: [
 		 {label:  "Hop", file: "sales/sale20261208.png"},
-		 {label: "Step", file: "sales/sale20261215.png"}
+		 {label: "Step", file: "sales/sale20261215.png"},
+		 {label: "Jump", file: "sales/sale20261222.png"}
 	 ],
 	 url: 'https://x.com/palmu_jp/status/2130180577575797022'},
 	{date: '2026-12-01T16:00', text: 'メンテ 14:00-16:00',
