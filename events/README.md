@@ -23,6 +23,7 @@ events
 - `HYA`: HALF-YEAR ANNIVERSARY
 - `FB`: ファンバッジメモリアル
 - `BD`: Palmu Special Birthday
-- `ALL`: 全員参加型イベント
+- `AUT`: 強制参加イベント
+- `MAJ`: 大型イベント
 - `ETC`: その他のイベント．スポンサー型？
 
